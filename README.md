@@ -67,7 +67,7 @@ Também tenho experiência prática com manutenção de computadores em projeto 
 
 - **Renner — Suporte Técnico (freelancer terceirizado):** suporte presencial, manutenção e instalação de sistemas, PDVs, Renner Service, Realize, notebooks e abertura de chamados.
 - **Projeto pelo Senac:** manutenção de computadores em ação prática/social.
-- **IIEO — Estágio de Apoio Administrativo:** organização de planilhas, documentos e apostilas, com atenção a detalhes e sigilo.
+- **Projeto Pet Shop:** desenvolvimento de aplicativo desktop para pet shop, com integração a banco de dados.
 
 ## Estatísticas do GitHub
 
