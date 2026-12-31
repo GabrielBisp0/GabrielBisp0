@@ -24,7 +24,7 @@
 
 ## Sobre mim
 
-Sou **Técnico em Informática formado pelo Senac** e busco minha primeira oportunidade em TI, com foco em **suporte técnico** e **desenvolvimento web**.
+Sou **Técnico em Informática formado pelo Senac** e busco minha primeira oportunidade em **suporte técnico** e **desenvolvimento web**.
 
 Recentemente, atuei por uma semana como **freelancer terceirizado de suporte técnico presencial na loja da Renner na Paulista**, realizando manutenção e instalação de sistemas seguindo manual técnico, com atuação em **PDVs, Renner Service, Realize e notebooks**, além da abertura de chamados.
 
