@@ -8,7 +8,7 @@
 
 <br />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=D6C7AE&center=true&vCenter=true&width=560&lines=Desenvolvimento+Web+%7C+Back-End;JavaScript+%7C+TypeScript+%7C+Rust" alt="Desenvolvimento Web, Back-End, JavaScript, TypeScript e Rust" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=D6C7AE&center=true&vCenter=true&width=560&lines=Desenvolvimento+Web+%7C+Back-End;JavaScript+%7C+SQL+%7C+MySQL" alt="Desenvolvimento Web, Back-End, JavaScript, SQL e MySQL" />
 
 <br />
 
@@ -37,7 +37,7 @@ Também tenho experiência prática com manutenção de computadores em projeto 
 ## 🔭 Trabalhando em
 
 - Aperfeiçoando em JavaScript
-- Aprendendo Rust e TypeScript
+- Estudando SQL e MySQL
 
 ## 🛠️ Tecnologias
 
