@@ -61,6 +61,8 @@ Também tenho experiência prática com manutenção de computadores em projeto 
   <img src="https://cdn.simpleicons.org/github/D6C7AE" width="28" height="28" alt="GitHub" align="middle" /> <strong>GitHub</strong>
   &nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="28" height="28" alt="SQL" align="middle" /> <strong>SQL</strong>
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/visualstudio/visualstudio-original.svg" width="28" height="28" alt="Visual Studio" align="middle" /> <strong>Visual Studio</strong>
 </p>
 
 ## Experiência prática
